@@ -17,3 +17,14 @@ A kit is a collection of items that a player may equip before dueling. Starting 
 ```
 
 You may override an existing kit by executing the above command with the same `<id>` when you have all items ready in your inventory. You may also configure a kit or an arena by diving into the configs located at `config/blockyarena` (not recommended).
+
+To remove any arena or kit with identifier `id`, execute 
+```
+/ba remove <type> <id>
+``` 
+with `<type>` being either `arena` or `kit`. 
+
+## Permission Nodes
+`create`: `blockyarena.create` <br>
+`remove`: `blockyarena.remove` <br>
+`edit`: `blockyarena.edit`
